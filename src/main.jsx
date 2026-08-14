@@ -4,6 +4,10 @@ import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
 import Apps from './App.jsx'
 
+import { BrowserRouter } from 'react-router-dom'
 createRoot(document.getElementById('root')).render(
-  <Apps/>,
+  <BrowserRouter>
+    <Apps/>
+  </BrowserRouter>
+,
 )
